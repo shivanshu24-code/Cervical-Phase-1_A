@@ -136,11 +136,4 @@ Phase 1A demonstrates that incorporating attention into CNNs improves interpreta
 
 ---
 
-If you want, I can also create:
 
-- 📊 **Phase 1A vs Phase 1B vs Phase 2 comparison README**
-- 🧾 **research-paper style "Methodology" section**
-- 🖼️ **architecture diagram for Phase 1A**
-
-which would make your repo look like a **full research project**.
-```
